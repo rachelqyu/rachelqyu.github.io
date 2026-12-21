@@ -10,7 +10,7 @@ nav_order: 3
 
 <b><u><a href="/assets/pdf/jmp_congress_overseas.pdf">"Congressional Oversight Overseas"</a></u></b> (_Job Market Paper_, Under Review)
 
-"Who Seeks Foreign Policy Information? Evidence from Congressional Delegations" (Revise and Resubmit, _Invited to Revise and Resubmit at the Journal of Political Institutions and Political Economy_)
+"Who Seeks Foreign Policy Information? Evidence from Congressional Delegations" (Revise and Resubmit, _Journal of Political Institutions and Political Economy_)
 
 "Can Trade Compensation Restore Political Trust? Evidence from the European Globalisation Adjustment Fund" with Søren Etzerodt & Ye June Jung (Under Review)
 
